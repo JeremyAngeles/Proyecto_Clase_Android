@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Sistema5027" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="android:windowSplashScreenBackground">#240B29</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/racoon_con_padding</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
